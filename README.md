@@ -19,8 +19,11 @@ The main objectives of this project are:
 
 ## 3. Dataset
 Dataset Name: Sample Superstore
+
 Dataset Source: Tableau Sample Data
+
 https://public.tableau.com/app/resources/sample-data
+
 Table Used: Orders
 
 For this project, I used the Orders table. The Returns and People tables are not included in the analysis.
