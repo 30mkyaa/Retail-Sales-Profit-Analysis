@@ -18,10 +18,10 @@ The main objectives of this project are:
 - Create an interactive dashboard to present business performance.
 
 ## 3. Dataset
-**Dataset Name:** Sample Superstore
-**Dataset Source:** Tableau Sample Data
+Dataset Name: Sample Superstore
+Dataset Source: Tableau Sample Data
 https://public.tableau.com/app/resources/sample-data
-**Table Used:** Orders
+Table Used: Orders
 
 For this project, I used the Orders table. The Returns and People tables are not included in the analysis.
 The Orders table contains information about orders, customers, products, sales, quantity, discounts, profit and shipping.
@@ -52,7 +52,9 @@ Average Order Value - Average sales value per order
 - Profit Margin: 12.56%
 - Average Order Value: 455.20
 
-These values reflect the overall KPI totals displayed in the Excel dashboard screenshots.
+These values reflect the overall KPI totals displayed in the Excel dashboard screenshot below.
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/6382218b-7f15-48bb-ab7e-3b42e5d94ad4" />
 
 ## 6. Analysis Performed
 
