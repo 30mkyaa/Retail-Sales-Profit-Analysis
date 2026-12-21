@@ -58,29 +58,23 @@ These values reflect the overall KPI totals displayed in the Excel dashboard scr
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/6382218b-7f15-48bb-ab7e-3b42e5d94ad4" />
 
 ## 6. Analysis Performed
-
 ### Sales Analysis
 - Analyzed monthly sales trends.
 - Compared yearly sales performance.
 - Studied sales performance across customer segments.
-
 ### Product Analysis
 - Compared sales and profit across product categories.
 - Identified the most profitable sub-categories.
 - Identified sub-categories generating losses.
-
 ### Regional Analysis
 - Compared sales and profit across four regions: Central, East, South and West.
 - Identified the highest and lowest-performing regions.
-
 ### Customer Analysis
 - Identified the top 10 customers based on sales.
 - Compared sales contributions from different customer segments.
-
 ### Discount Analysis
 - Compared profit across different discount levels.
 - Identified discount levels associated with negative profit.
-
 ### Shipping Analysis
 - Compared sales across First Class, Second Class, Standard Class and Same Day shipping.
 
@@ -97,27 +91,46 @@ Created an interactive Excel dashboard containing:
 The dashboard includes Year, Month and Region Slicers to explore business performance from different perspectives.
 
 ## 8. Key Business Insights
+
 Based on the dashboard results:
+
 1. **Overall Performance:** The business generated approximately 2,327K in sales and 292K in profit, with a profit margin of 12.56%.
+  
 2. **Yearly Sales:** Sales increased across the years displayed, from approximately 494K in 2023 to 746K in 2026.
+
 3. **Regional Performance:** West generated the highest sales and profit among the four regions, while South had the lowest sales and profit.
+
 4. **Category Performance:** Technology generated the highest sales and profit among the three product categories.
+
 5. **Sub-Category Performance:** Copiers generated the highest profit, while Tables recorded the largest loss among the displayed sub-categories.
+
 6. **Customer Segment:** Consumer customers contributed approximately 50% of total sales, making this the largest customer segment.
+
 7. **Discount Analysis:** Several higher discount levels showed negative profit, indicating that discounting may affect profitability.
+
 8. **Shipping Performance:** Standard Class generated the highest sales among the four shipping methods.
 
 ## 9. Business Recommendations
+
 Based on the analysis, the business can consider the following actions:
+
 - Study the reasons behind the strong performance of the West region.
+
 - Review the pricing, costs and discounts of loss-making sub-categories such as Tables.
+
 - Carefully evaluate high discount offers to avoid reducing profit.
+
 - Continue studying the products and categories that generate strong sales and profit.
+
 - Understand Consumer customer buying patterns and explore opportunities to grow other customer segments.
+
 - Review shipping costs and service performance before changing shipping options.
 
 ## 10. Conclusion
 This project helped me understand how Microsoft Excel can be used to analyze retail business data.
+
 I used PivotTables, PivotCharts and slicers to calculate important KPIs, compare business performance and create an interactive dashboard.
+
 The analysis helped identify sales trends, profitable products, regional performance, customer contributions and areas that need improvement.
+
 This project demonstrates my ability to use Excel to analyze data, present business insights and support data-driven decision-making.
